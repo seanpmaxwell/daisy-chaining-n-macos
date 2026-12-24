@@ -1,4 +1,17 @@
-# Troubleshooting daisy-chaining a Thunderbolt monitor on macOS
+# Troubleshoot daisy-chaining multiple monitors on macOS
+
+## Table of Contents
+
+| File | What's in it |
+|---|---|
+| [Symptoms and setup](01-what-was-the-problem.md) | What went wrong, and the full hardware list |
+| [How we diagnosed it](02-how-we-diagnosed-it.md) | Everything tried, including the dead ends |
+| [The cause](03-what-was-the-issue.md) | The likely cause, the evidence, and what is still a guess |
+| [Fix using BetterDisplay](04-fix-using-betterdisplay.md) | Step by step, with recovery steps |
+| [Claude's mistakes](05-claude-mistakes.md) | Where the AI I used went wrong, and what to learn from it |
+| [assets](assets/) | Screenshots, sample EDID files and the script |
+
+## Summary
 
 I run two monitors from a MacBook Pro over one Thunderbolt cable: a 40" Dell U4025QW, with a 24" Dell P2421D connected through it. The 24" went black every time I unplugged and reconnected the Mac. The cables, ports and monitors were all fine.
 
@@ -23,17 +36,6 @@ The third check takes a minute and needs no tools. I wish I had started there.
 If your two monitors are the same model, also check whether they report the same serial number. That can cause similar symptoms and needs a different fix.
 
 **Quick workaround:** turn the big monitor off, connect the Mac, wait for the second monitor, then turn the big one back on.
-
-## Contents
-
-| File | What's in it |
-|---|---|
-| [Symptoms and setup](01-what-was-the-problem.md) | What went wrong, and the full hardware list |
-| [How we diagnosed it](02-how-we-diagnosed-it.md) | Everything tried, including the dead ends |
-| [The cause](03-what-was-the-issue.md) | The likely cause, the evidence, and what is still a guess |
-| [Fix using BetterDisplay](04-fix-using-betterdisplay.md) | Step by step, with recovery steps |
-| [Claude's mistakes](05-claude-mistakes.md) | Where the AI I used went wrong, and what to learn from it |
-| [assets](assets/) | Screenshots, sample EDID files and the script |
 
 ## About this write-up
 
