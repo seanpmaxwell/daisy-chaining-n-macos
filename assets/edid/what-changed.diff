@@ -1,0 +1,56 @@
+--- original
++++ 60Hz
+@@ -51,9 +51,9 @@
+     Display Product Serial Number: 'REDACTED'
+     Display Product Name: 'DELL U4025QW'
+     Display Range Limits:
+-      Monitor ranges (Bare Limits): 48-120 Hz V, 280-280 kHz H, max dotclock 1500 MHz
++      Monitor ranges (Bare Limits): 48-60 Hz V, 30-136 kHz H, max dotclock 750 MHz
+   Extension blocks: 2
+-Checksum: 0xcf
++Checksum: 0xee
+ 
+ ----------------
+ 
+@@ -65,7 +65,6 @@
+   Supports YCbCr 4:2:2
+   Native detailed modes: 1
+   Video Data Block:
+-    VIC 193:  5120x2160  120.000000 Hz  64:27   270.000 kHz   1485.000000 MHz
+     VIC 126:  5120x2160   60.000000 Hz  64:27   135.000 kHz    742.500000 MHz
+     VIC 125:  5120x2160   50.000000 Hz  64:27   112.500 kHz    742.500000 MHz
+     VIC 123:  5120x2160   30.000000 Hz  64:27    66.000 kHz    396.000000 MHz
+@@ -98,7 +97,7 @@
+     DTD 3:  2560x1440   59.950550 Hz  16:9     88.787 kHz    241.500000 MHz (929 mm x 392 mm)
+                  Hfront   48 Hsync  32 Hback   80 Hpol P
+                  Vfront    3 Vsync   5 Vback   33 Vpol N
+-Checksum: 0x15
++Checksum: 0xd8
+ 
+ ----------------
+ 
+@@ -122,13 +121,10 @@
+     DTD:  5120x2160   49.982525 Hz  64:27   110.511 kHz    583.500000 MHz (aspect 64:27, no 3D stereo)
+                Hfront   48 Hsync  32 Hback   80 Hpol P
+                Vfront    3 Vsync  10 Vback   38 Vpol N
+-    DTD:  5120x2160  120.000000 Hz  64:27   270.000 kHz   1485.000000 MHz (aspect 64:27, no 3D stereo)
+-               Hfront  164 Hsync  88 Hback  128 Hpol P
+-               Vfront    8 Vsync  10 Vback   72 Vpol P
+     DTD:  5120x2160   30.000484 Hz  64:27    65.731 kHz    347.060000 MHz (aspect 64:27, no 3D stereo)
+                Hfront   48 Hsync  32 Hback   80 Hpol P
+                Vfront    3 Vsync  10 Vback   18 Vpol N
+-  Checksum: 0x2f
++  Checksum: 0x0a
+ Checksum: 0x90
+ 
+ ----------------
+@@ -139,8 +135,7 @@
+ 
+ EDID:
+   Base EDID: Some timings are out of range of the Monitor Ranges:
+-    Vertical Freq: 24.000 - 120.000 Hz (Monitor: 48.000 - 120.000 Hz)
+-    Horizontal Freq: 31.250 - 270.000 kHz (Monitor: 280.000 - 280.000 kHz)
++    Vertical Freq: 24.000 - 75.029 Hz (Monitor: 48.000 - 60.000 Hz)
+   CTA-861: Native progressive resolution of 2560x1080 is smaller than the max preferred progressive resolution 5120x2160.
+ 
+ Failures:

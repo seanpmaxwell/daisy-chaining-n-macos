@@ -1,0 +1,5 @@
+# EDID exports contain monitor serial numbers. Only the redacted samples are public.
+*.bin
+!assets/edid/*_redacted.bin
+
+.DS_Store
