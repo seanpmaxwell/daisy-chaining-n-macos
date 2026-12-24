@@ -2,6 +2,8 @@
 
 This took far longer than it needed to, so the dead ends are here too. Roughly in order:
 
+<p align="center">· · ·</p>
+
 ## 1. Settings, firmware and cables
 
 | Tried | Result |
@@ -15,6 +17,8 @@ This took far longer than it needed to, so the dead ends are here too. Roughly i
 | Allow accessories to connect: Always | Didn't help |
 | Displays have separate Spaces: on | Didn't help |
 
+<p align="center">· · ·</p>
+
 ## 2. Sleep and the lid
 
 My Mac sits closed in a stand, so unplugging it also puts it to sleep. That looked promising.
@@ -25,6 +29,8 @@ My Mac sits closed in a stand, so unplugging it also puts it to sleep. That look
 | Sleep and wake without unplugging | Works normally |
 | Sleep, unplug, reconnect, wake | Still failed |
 | Restart while the 24" is black | Still failed |
+
+<p align="center">· · ·</p>
 
 ## 3. Swapping parts
 
@@ -39,6 +45,8 @@ While it was failing, the Mac still had a full-speed link to the 40":
 
 ![Thunderbolt/USB4 details in System Information](assets/images/thunderbolt-system-information.png)
 
+<p align="center">· · ·</p>
+
 ## 4. The macOS Shortcut
 
 Turning the 40" off made the 24" appear, so we tried to automate that. In Apple's Shortcuts app, using BetterDisplay's actions:
@@ -48,6 +56,8 @@ Turning the 40" off made the 24" appear, so we tried to automate that. In Apple'
 3. **Connect or Disconnect a Display**: U4025QW, **On**
 
 It ran fine when both monitors were already working. It did not rescue a black 24", even with a 60 second wait. Only the monitor's physical power button did.
+
+<p align="center">· · ·</p>
 
 ## 5. The tests that cracked it
 
@@ -61,6 +71,8 @@ It ran fine when both monitors were already working. It did not rescue a black 2
 
 Over USB-C, the order mattered, not the cable. The built-in HDMI port was the exception. That suggested the 40" was using something up.
 
+<p align="center">· · ·</p>
+
 ## 6. Confirming it
 
 We compared the U4025QW's refresh rate menu in both states:
@@ -73,6 +85,8 @@ We compared the U4025QW's refresh rate menu in both states:
 The Mac appeared to give the 40" everything when it was alone, and less when it had to share.
 
 We also checked whether the monitor could limit itself. With Thunderbolt Daisy Chain on Standard, 120 Hz was still offered, so that setting couldn't provide the limit. That left the Mac's side.
+
+<p align="center">· · ·</p>
 
 ## If I did this again
 

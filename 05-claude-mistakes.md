@@ -2,6 +2,8 @@
 
 I used Claude for the whole investigation. It got to the answer, but took plenty of wrong turns. They're listed because most are easy for a person to make too.
 
+<p align="center">· · ·</p>
+
 ## The one that mattered most
 
 **It had the key clue almost at the start and explained it away.**
@@ -14,6 +16,8 @@ Much later it did suggest that the 40" was using up the Mac's capacity. When I s
 
 **Lesson:** when evidence seems to rule out a theory, check the assumption that connects the two.
 
+<p align="center">· · ·</p>
+
 ## Declaring victory too early
 
 - **It blamed the U4025QW's Thunderbolt port**, said the cause had been found, and drafted a support report for Dell. The Windows laptop then worked on the same port.
@@ -21,6 +25,8 @@ Much later it did suggest that the 40" was using up the Mac's capacity. When I s
 - **It told me several times to stop testing** and accept the workaround. The fix was still out there.
 
 **Lesson:** "I can't think of anything else" is not the same as "there is nothing else".
+
+<p align="center">· · ·</p>
 
 ## Trusting single results
 
@@ -32,6 +38,8 @@ Some of the failures were random. Claude still credited fixes to changes that ha
 
 **Lesson:** with an intermittent fault, one success means very little. Repeat it five times before believing it.
 
+<p align="center">· · ·</p>
+
 ## Recommending things it hadn't tested
 
 - **It repeatedly called two cables the reliable fix.** When I connected the 24" directly, it failed in the same way.
@@ -39,6 +47,8 @@ Some of the failures were random. Claude still credited fixes to changes that ha
 - **It suspected my extension leads** after they had already carried a working picture.
 
 **Lesson:** say "I expect" until someone has tried it.
+
+<p align="center">· · ·</p>
 
 ## Not asking, or misreading
 
@@ -49,11 +59,15 @@ Some of the failures were random. Claude still credited fixes to changes that ha
 
 **Lesson:** agree on the facts and the names of things before forming a theory.
 
+<p align="center">· · ·</p>
+
 ## Searching for the symptom, not the cause
 
 Early searches were about monitors not reconnecting, and found general advice. The answer was already online, but it only turned up once we searched for refresh rate, EDID and display limits.
 
 **Lesson:** each time the theory changes, search again using its words.
+
+<p align="center">· · ·</p>
 
 ## What it did well
 
@@ -61,6 +75,8 @@ Early searches were about monitors not reconnecting, and found general advice. T
 - It suggested connecting the 24" first, and comparing the refresh rate menus. Those two tests settled it.
 - It corrected itself when a result contradicted it, and updated the report instead of defending it.
 - It edited the EDID, checked the changes with a decoder, and warned me off the option that could damage the monitor.
+
+<p align="center">· · ·</p>
 
 ## What I'd tell someone troubleshooting with AI
 
