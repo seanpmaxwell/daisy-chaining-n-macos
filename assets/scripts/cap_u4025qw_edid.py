@@ -8,8 +8,8 @@ This only reads one file and writes a new one. It never talks to a monitor, and
 it never overwrites an existing file. The capped copy keeps your real serial
 numbers, so do not publish it.
 
-It was written for one layout (Thunderbolt input, firmware M3T106) and stops
-if the file looks different, rather than guessing. For other monitors, see
+It is for the U4025QW Thunderbolt input (product code 4308) and stops if the
+file looks different, rather than guessing. For other monitors, see
 https://github.com/rennerdo30/edid-refresh-cap
 """
 import argparse
@@ -61,16 +61,36 @@ def cap(blocks):
     cta[2] -= 1               # detailed timings start one byte earlier
     cta[4] -= 1               # the video block is one byte shorter
 
-    # 3. DisplayID block: remove the 5120x2160 at 120 Hz detailed timing
-    need(did[0] == 0x70, "no DisplayID block")
-    head = did.find(b"\x03\x01\x50")
-    need(head > 0, "DisplayID timings are not laid out as expected")
-    at = head + 3 + 2 * 20    # third of four 20-byte timings
-    clock = int.from_bytes(did[at:at + 3], "little") + 1
-    need(clock == 148500, "the third DisplayID timing is not the 1485 MHz, 120 Hz one")
-    did[:] = did[:at] + did[at + 20:126] + bytes(20) + b"\0\0"
-    did[head + 2] -= 20
+    # 3. DisplayID block: remove every detailed timing above 60 Hz
+    need(did[0] == 0x70 and did[2] == 121, "no full-size DisplayID block")
+    at, end, seen, removed = 5, 126, False, 0
+    while at + 3 <= end and any(did[at:at + 3]):
+        tag, size = did[at], did[at + 2]
+        need(at + 3 + size <= end, "a DisplayID data block runs past the end")
+        if tag == 0x03:       # Type I detailed timings, 20 bytes each
+            need(size % 20 == 0, "DisplayID timings are not laid out as expected")
+            seen, kept = True, b""
+            for i in range(at + 3, at + 3 + size, 20):
+                t = did[i:i + 20]
+                if timing_hz(t) > 61:
+                    need(not t[3] & 0x80, "a timing above 60 Hz is marked preferred")
+                    removed += 1
+                else:
+                    kept += t
+            need(kept, "no timing of 60 Hz or less would be left")
+            cut = size - len(kept)
+            did[:] = did[:at + 3] + kept + did[at + 3 + size:end] + bytes(cut) + did[end:]
+            did[at + 2] = size = len(kept)
+        at += 3 + size
+    need(seen and removed, "no DisplayID timing above 60 Hz found")
     did[126] = -sum(did[1:126]) % 256
+
+
+def timing_hz(t):
+    def u16(i):
+        return int.from_bytes(t[i:i + 2], "little")
+    clock = (int.from_bytes(t[:3], "little") + 1) * 10_000
+    return clock / ((u16(4) + u16(6) + 2) * (u16(12) + u16(14) + 2))
 
 
 def redact(blocks):
