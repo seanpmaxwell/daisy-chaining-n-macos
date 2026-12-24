@@ -5,12 +5,16 @@ The idea is to export the monitor's EDID, make a copy without 120 Hz, and have B
 > [!WARNING]
 > Never use **Write EDID to Device**. That writes to the monitor's own memory, and a bad write can permanently damage it. Nothing in the steps below writes to the monitor.
 
+<p align="center">· · ·</p>
+
 ## Before you start
 
 - You need **BetterDisplay Pro** (or its trial) to apply an EDID. Exporting is free.
 - Keep the **MacBook's lid open**, so you still have a screen if something goes wrong.
 - Connect **only** the high refresh rate monitor.
 - You lose 120 Hz on that monitor from this Mac. With two monitors I couldn't use it anyway. Other computers aren't affected.
+
+<p align="center">· · ·</p>
 
 ## 1. Export the EDID
 
@@ -19,6 +23,8 @@ The idea is to export the monitor's EDID, make a copy without 120 Hz, and have B
 3. Click **Export EDID Data…** and keep this file as your backup. The example below assumes it's on your Desktop as `exported.bin`.
 
 This file and the 60 Hz copy both contain your monitor's serial numbers. Keep them out of any public repo. To share one, [make a redacted copy](assets/README.md).
+
+<p align="center">· · ·</p>
 
 ## 2. Make the 60 Hz copy
 
@@ -40,12 +46,16 @@ edid-decode ~/Desktop/U4025QW_60Hz_EDID.bin
 
 There should be no checksum errors and no 120 Hz modes. Some conformity warnings are normal, and my monitor's original file has them too. The capped file also warns that some old 75 Hz modes are above the new 60 Hz limit, which is expected.
 
+<p align="center">· · ·</p>
+
 ## 3. Apply it
 
 1. In **Display EDID**, click **Load Custom EDID…**, then **Load EDID Data…**, and choose the 60 Hz file.
 2. Click **Apply Custom EDID Now** and confirm. The screen may flicker.
 3. Open **System Settings > Displays** and check that "120 Hertz" is gone. If it isn't, stop here.
 4. Connect the second monitor. It should come on, even though it was connected second.
+
+<p align="center">· · ·</p>
 
 ## 4. Make it stick
 
@@ -56,6 +66,8 @@ There should be no checksum errors and no 120 Hz modes. Some conformity warnings
 3. Go back to one cable, then unplug and reconnect at least five times.
 4. Restart twice, including once with the lid closed.
 
+<p align="center">· · ·</p>
+
 ## Other user accounts on the same Mac
 
 BetterDisplay keeps separate settings for each user:
@@ -65,6 +77,8 @@ BetterDisplay keeps separate settings for each user:
 3. Check that Pro is active in each account, and that the automatic switch and open at login are on.
 
 Don't publish that export. It can contain your monitor's serial number.
+
+<p align="center">· · ·</p>
 
 ## If something goes wrong
 
@@ -78,6 +92,8 @@ Don't publish that export. It can contain your monitor's serial number.
 | Second monitor is black at the login screen | Log in. BetterDisplay isn't running before that |
 
 After a monitor firmware update, export the EDID again and make a new copy.
+
+<p align="center">· · ·</p>
 
 ## Without BetterDisplay
 

@@ -10,6 +10,8 @@ The 24" plugs into the U4025QW's Thunderbolt 4 downstream port (40 Gb/s, 15 W), 
 
 It worked until I unplugged the Mac. When I plugged it back in, the 40" returned and the 24" stayed black.
 
+<p align="center">· · ·</p>
+
 ## Symptoms
 
 - The 24" showed "No DP signal from your device", and macOS didn't list it at all.
@@ -19,6 +21,8 @@ It worked until I unplugged the Mac. When I plugged it back in, the 40" returned
 - A Windows laptop on the same monitors reconnected without trouble.
 
 ![No DP signal message on the P2421D](assets/images/no-dp-signal.png)
+
+<p align="center">· · ·</p>
 
 ## Hardware and software
 

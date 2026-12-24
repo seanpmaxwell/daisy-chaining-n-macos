@@ -11,6 +11,8 @@ The U4025QW advertises 5120 × 2160 at 120 Hz. When it connected first, my M4 Pr
 | 40" turned off | Its share is released, so the 24" comes on |
 | Restart, or reconnect over one cable | Both start together, so the result can depend on which is ready first |
 
+<p align="center">· · ·</p>
+
 ## The evidence
 
 - The connection order decided whether it worked.
@@ -27,6 +29,8 @@ The U4025QW advertises 5120 × 2160 at 120 Hz. When it connected first, my M4 Pr
 
 Apple doesn't describe the limit in pixels per second. That comparison is mine.
 
+<p align="center">· · ·</p>
+
 ## What is still a guess
 
 - I inferred the reservation from behavior. Apple documents how much two displays can use, but I haven't seen it say that capacity is reserved for the fastest *advertised* mode.
@@ -34,6 +38,8 @@ Apple doesn't describe the limit in pixels per second. That comparison is mine.
 - Five reconnects and two restarts is a small sample, so a rare failure could still turn up.
 - I don't know why HDMI straight from the Mac worked. It may be handled separately.
 - I only tested one Mac, on one version of macOS.
+
+<p align="center">· · ·</p>
 
 ## Others have seen this
 
