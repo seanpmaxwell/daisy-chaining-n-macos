@@ -1,4 +1,4 @@
-# Troubleshooting multiple-monitor, daisy-chain setup on macOS
+# Troubleshooting multi-monitor, daisy-chain setup on macOS
 
 ## Table of Contents
 
